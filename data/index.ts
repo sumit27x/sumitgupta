@@ -76,7 +76,8 @@ export const projects = [
     id: 1,
     title: "Soul Of Hospitality",
     des: "Hospitality & travel media platform showcasing industry insights and stories.",
-    img: "/project/soh2.png",
+    img: "/image/soh.png",
+    // img: "/image/soul-of-hospitality.png",
     iconLists: [
       "/icon/next.svg",
       "/icon/tail.svg",
@@ -90,7 +91,7 @@ export const projects = [
     id: 2,
     title: "Urbania Realty",
     des: "Luxury real estate website for premium residential developments.",
-    img: "/project/urbania2.png",
+    img: "/image/urbania.png",
     iconLists: [
       "/icon/next.svg",
       "/icon/tail.svg",
@@ -100,11 +101,26 @@ export const projects = [
     link: "https://urbaniarealty.in/",
   },
 
+        {
+    id: 15,
+    title: "MSE-Metropolitan Stock Exchange",
+    des: "A dynamic and secure platform delivering seamless access to modern financial markets and trading.",
+    img: "/image/mse.png",
+    iconLists: [
+      "/icon/next.svg",
+      "/icon/tail.svg",
+      "/icon/ts.svg",
+      "/icon/node.svg",
+      "/icon/postgresql.svg",
+    ],
+    link: "https://mseindia.com/",
+  },
+
   {
     id: 3,
     title: "NMIMS",
     des: "online education offering industry-focused degree and professional programs.",
-    img: "/project/nmims1.png",
+    img: "/image/nmims.png",
     iconLists: [
       "/icon/next.svg",
       "/icon/tail.svg",
@@ -114,6 +130,21 @@ export const projects = [
     ],
     link: "https://online.nmims.edu/",
   },
+
+  {
+    id: 6,
+    title: "Soulinkk",
+    des: "Digital media and publishing platform for branded content and storytelling.",
+    img: "/image/soulinkk.png",
+    iconLists: [
+      "/icon/next.svg",
+      "/icon/tail.svg",
+      "/icon/strapi.svg",
+      "/icon/gsap.svg",
+    ],
+    link: "https://www.soulinkkworldwidemedia.com/",
+  },
+
 
   //   {
   //   id: 3,
@@ -130,25 +161,11 @@ export const projects = [
   //   link: "https://holimela.lovebraj.com/",
   // },
 
-        {
-    id: 15,
-    title: "MSE-Metropolitan Stock Exchange",
-    des: "A dynamic and secure platform delivering seamless access to modern financial markets and trading.",
-    img: "/project/mse.png",
-    iconLists: [
-      "/icon/next.svg",
-      "/icon/tail.svg",
-      "/icon/ts.svg",
-      "/icon/node.svg",
-      "/icon/postgresql.svg",
-    ],
-    link: "https://uat.mseindia.com/",
-  },
   {
     id: 4,
     title: "Simpolo",
     des: "Premium tiles and bathware brand website with product showcases.",
-    img: "/project/simpolo.png",
+    img: "/image/simpolo.png",
     iconLists: [
       "/icon/next.svg",
       "/icon/tail.svg",
@@ -162,7 +179,7 @@ export const projects = [
     id: 5,
     title: "Begur",
     des: "Corporate law firm website with a focus on legal expertise and trust.",
-    img: "/project/begur.png",
+    img: "/image/begur.png",
     iconLists: [
       "/icon/next.svg",
       "/icon/tail.svg",
@@ -172,25 +189,12 @@ export const projects = [
     link: "https://www.begurs.com/",
   },
 
-  {
-    id: 6,
-    title: "Soulinkk",
-    des: "Digital media and publishing platform for branded content and storytelling.",
-    img: "/project/soulnkk1.png",
-    iconLists: [
-      "/icon/next.svg",
-      "/icon/tail.svg",
-      "/icon/strapi.svg",
-      "/icon/gsap.svg",
-    ],
-    link: "https://www.soulinkkworldwidemedia.com/",
-  },
 
   {
     id: 7,
     title: "Bellwether Capital",
     des: "Professional investment and real estate capital firm website focused on growth, strategy, and long-term value.",
-    img: "/project/bellwether.png",
+    img: "/image/bellwether.png",
     iconLists: [
       "/icon/next.svg",
       "/icon/tail.svg",
@@ -203,7 +207,7 @@ export const projects = [
     id: 8,
     title: "Magus Fashion",
     des: "A modern fashion brand website showcasing collections, style, and contemporary design aesthetics.",
-    img: "/project/magus.png",
+    img: "/image/magus.png",
     iconLists: [
       "/icon/html.svg",
       "/icon/bootstrap.svg",
@@ -224,7 +228,7 @@ export const projects = [
     id: 14,
     title: "Mindspace Fusion",
     des: "A sleek digital showcase for modern urban living, blending style, space, and smart design.",
-    img: "/project/mindspace-fusion.png",
+    img: "/image/mindspace-fusion.png",
     iconLists: [
       "/icon/html.svg",
       "/icon/bootstrap.svg",
@@ -237,7 +241,7 @@ export const projects = [
     id: 10,
     title: "Runwal Realty",
     des: "Premium real estate brand highlighting residential and commercial projects.",
-    img: "/project/runwal.png",
+    img: "/image/runwal.png",
     iconLists: [
       "/icon/html.svg",
       "/icon/tail.svg",
@@ -251,7 +255,7 @@ export const projects = [
     id: 11,
     title: "RS Equipment",
     des: "professional healthcare equipment platform supplying quality hospital and medical solutions with trust and reliability.",
-    img: "/project/rs.webp",
+    img: "/image/rs-equipment.webp",
     iconLists: [
       "/icon/next.svg",
       "/icon/tail.svg",
@@ -265,7 +269,7 @@ export const projects = [
     id: 12,
     title: "Trail Blazer Tours",
     des: "Travel and tourism website offering curated holiday experiences.",
-    img: "/project/tbi.png",
+    img: "/image/trail-blazer-tours.png",
     iconLists: [
       // "/icon/next.svg",
       "/icon/tail.svg",
@@ -280,7 +284,7 @@ export const projects = [
     id: 13,
     title: "Cignus Powai",
     des: "Real estate project website for a modern urban property.",
-    img: "/project/cignus.png",
+    img: "/image/cignus.png",
     iconLists: [
       "/icon/html.svg",
       "/icon/bootstrap.svg",
@@ -288,6 +292,19 @@ export const projects = [
       "/icon/wordpress.svg",
     ],
     link: "https://www.cignuspowai.com/",
+  },
+  {
+    id: 16,
+    title: "Dolat Capital Quant",
+    des: "Quantitative investing website showcasing data-driven equity strategies and research.",
+    img: "/image/dolat-capital-quant.png",
+    iconLists: [
+      "/icon/html.svg",
+      "/icon/js.svg",
+      "/icon/gsap.svg",
+      "/icon/wordpress.svg",
+    ],
+    link: "https://quant.dolatcapital.com/",
   },
 
 
