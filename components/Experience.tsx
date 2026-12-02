@@ -9,19 +9,21 @@ const Experience = () => {
 
   return (
     <div className="py-20 w-full">
-      <h1 className="heading">
+      <h1 className="heading" data-aos="fade-up">
         My <span className="text-purple">work experience</span>
       </h1>
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 mt-12">
-        <div className="col-span-1 rounded-lg from-gray-950 border border-black-300 flex items-center justify-center">
+        <div data-aos="fade-right" className="col-span-1 rounded-lg from-gray-950 border border-black-300 flex items-center justify-center">
           <IconCloudDemo />
         </div>
 
-        <div className="col-span-2 rounded-lg #000319 border border-black-300">
+        <div data-aos="fade-left" className="col-span-2 rounded-lg #000319 border border-black-300">
           <div className="sm:py-5 py-2.5 sm:px-5 px-2.5">
             {workExperiences.map((item, index) => (
               <div
                 key={index}
+                data-aos="fade-up"
+                data-aos-delay={index * 100}
                 onClick={() => setAnimationName(item.animation.toLowerCase())}
                 onPointerOver={() =>
                   setAnimationName(item.animation.toLowerCase())

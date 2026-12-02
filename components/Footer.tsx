@@ -21,7 +21,10 @@ const Footer = () => {
         />
       </div>
 
-      <div className="relative z-10 flex flex-col items-center text-center">
+      <div
+        className="relative z-10 flex flex-col items-center text-center"
+        data-aos="fade-up"
+      >
         <h1 className="heading lg:max-w-[45vw]">
           Ready to take <span className="text-purple">your</span> digital
           presence to the next level?
@@ -39,7 +42,7 @@ const Footer = () => {
         </a>
       </div>
 
-      <div className="relative z-10 flex mt-16 md:flex-row flex-col justify-between items-center w-full">
+      <div data-aos="fade-up" data-aos-offset="0" className="relative z-10 flex mt-16 md:flex-row flex-col justify-between items-center w-full">
         {/* Copyright text */}
         <p className="md:text-base text-sm md:font-normal font-light">
           Copyright © 2026 Sumit Gupta

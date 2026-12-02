@@ -162,8 +162,10 @@ interface ProjectItemType {
 // ✅ Optimized Project Card
 const ProjectItem = React.memo(function ProjectItem({
   item,
+  index,
 }: {
   item: ProjectItemType;
+  index: number;
 }) {
   const { ref, isVisible } = useInView(0.2);
   const isMobile = typeof window !== "undefined" && window.innerWidth < 768;
@@ -171,6 +173,8 @@ const ProjectItem = React.memo(function ProjectItem({
   return (
     <div
       ref={ref}
+      data-aos="fade-up"
+      data-aos-delay={(index % 3) * 120}
       className="relative flex items-center justify-center"
       style={{ width: "100%", maxWidth: "21rem", height: "26rem" }}
     >
@@ -220,6 +224,8 @@ const ProjectItem = React.memo(function ProjectItem({
               src={item.img}
               alt="cover"
               fill
+              quality={100}
+              sizes="(max-width: 768px) 90vw, 300px"
               style={{ objectFit: "cover" }}
               loading="lazy"
               className="rounded-2xl"
@@ -285,14 +291,14 @@ const RecentProjects = () => {
 
   return (
     <div className="py-20" id="projects">
-      <h1 className="heading">
+      <h1 className="heading" data-aos="fade-up">
         A small selection of{" "}
         <span className="text-purple">recent projects</span>
       </h1>
 
       <div className="flex flex-wrap items-center justify-center p-4 gap-10 mt-10">
-        {memoizedProjects.map((item: ProjectItemType) => (
-          <ProjectItem item={item} key={item.id} />
+        {memoizedProjects.map((item: ProjectItemType, i: number) => (
+          <ProjectItem item={item} index={i} key={item.id} />
         ))}
       </div>
     </div>
