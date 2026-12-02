@@ -20,6 +20,31 @@ export default function SmoothScroll({
       autoRaf: true,
     });
 
+    // While the page is moving, ignore the mouse: otherwise cards sliding under a
+    // parked cursor fire hover effects (e.g. mounting WebGL in Approach cards),
+    // which causes the random "break" in the middle of a smooth scroll.
+    const root = document.documentElement;
+    let scrolling = false;
+    let stopTimer: ReturnType<typeof setTimeout>;
+    lenis.on("scroll", () => {
+      if (!scrolling) {
+        scrolling = true;
+        root.classList.add("is-scrolling");
+      }
+      clearTimeout(stopTimer);
+      stopTimer = setTimeout(() => {
+        scrolling = false;
+        root.classList.remove("is-scrolling");
+      }, 120);
+    });
+
+    // Once images / fonts finish loading, re-measure so Lenis and AOS use the real page height.
+    const onLoad = () => {
+      lenis.resize();
+      AOS.refresh();
+    };
+    window.addEventListener("load", onLoad);
+
     // Pause infinite CSS animations (spinning borders, gradient blobs) while
     // they are off screen, so scrolling stays at a steady 60fps.
     const io = new IntersectionObserver(
@@ -52,6 +77,9 @@ export default function SmoothScroll({
     mo.observe(document.body, { childList: true, subtree: true });
 
     return () => {
+      window.removeEventListener("load", onLoad);
+      clearTimeout(stopTimer);
+      root.classList.remove("is-scrolling");
       mo.disconnect();
       io.disconnect();
       lenis.destroy();

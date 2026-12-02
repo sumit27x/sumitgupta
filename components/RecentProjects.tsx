@@ -175,7 +175,7 @@ const ProjectItem = React.memo(function ProjectItem({
       ref={ref}
       data-aos="fade-up"
       data-aos-delay={(index % 3) * 120}
-      className="relative flex items-center justify-center"
+      className="relative flex items-center justify-center mx-auto"
       style={{ width: "100%", maxWidth: "21rem", height: "26rem" }}
     >
       {/* Animated border */}
@@ -296,7 +296,7 @@ const RecentProjects = () => {
         <span className="text-purple">recent projects</span>
       </h1>
 
-      <div className="flex flex-wrap items-center justify-center p-4 gap-10 mt-10">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-items-center p-4 gap-10 mt-10 md:max-[1023px]:[&>*:last-child]:col-span-2">
         {memoizedProjects.map((item: ProjectItemType, i: number) => (
           <ProjectItem item={item} index={i} key={item.id} />
         ))}

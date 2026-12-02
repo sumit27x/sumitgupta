@@ -238,6 +238,16 @@ export function WebGLRendererConfig() {
   return null;
 }
 
+// OrbitControls sets touch-action:none on the canvas, which blocks touch scrolling
+// (and Lenis) whenever a finger is on the globe. Allow vertical page scroll instead.
+function AllowPageScroll() {
+  const { gl } = useThree();
+  useEffect(() => {
+    gl.domElement.style.touchAction = "pan-y";
+  }, [gl]);
+  return null;
+}
+
 export function World(props: WorldProps) {
   const { globeConfig } = props;
   const scene = new Scene();
@@ -270,6 +280,7 @@ export function World(props: WorldProps) {
         minPolarAngle={Math.PI / 3.5}
         maxPolarAngle={Math.PI - Math.PI / 3}
       />
+      <AllowPageScroll />
     </Canvas>
   );
 }
