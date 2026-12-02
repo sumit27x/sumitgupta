@@ -296,7 +296,7 @@ const RecentProjects = () => {
         <span className="text-purple">recent projects</span>
       </h1>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-items-center p-4 gap-10 mt-10 md:max-[1023px]:[&>*:last-child]:col-span-2">
+      <div className="grid grid-cols-[minmax(0,21rem)] md:grid-cols-[repeat(2,minmax(0,21rem))] lg:grid-cols-[repeat(3,minmax(0,21rem))] justify-center justify-items-center p-4 gap-10 mt-10 md:max-[1023px]:[&>*:last-child]:col-span-2">
         {memoizedProjects.map((item: ProjectItemType, i: number) => (
           <ProjectItem item={item} index={i} key={item.id} />
         ))}
