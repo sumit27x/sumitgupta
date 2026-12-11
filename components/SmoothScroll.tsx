@@ -5,6 +5,19 @@ import Lenis from "lenis";
 import AOS from "aos";
 import "aos/dist/aos.css";
 
+function scrollsInside(node: Element): boolean {
+  for (
+    let el: Element | null = node;
+    el && el !== document.body && el !== document.documentElement;
+    el = el.parentElement
+  ) {
+    const oy = getComputedStyle(el).overflowY;
+    if ((oy === "auto" || oy === "scroll") && el.scrollHeight > el.clientHeight + 1)
+      return true;
+  }
+  return false;
+}
+
 export default function SmoothScroll({
   children,
 }: {
@@ -14,28 +27,12 @@ export default function SmoothScroll({
     AOS.init({ duration: 800, easing: "ease-out-cubic", once: true, offset: 80 });
 
     const lenis = new Lenis({
-      lerp: 0.02,
-      wheelMultiplier: 0.9,
+      // Same settings as the mithibai-website reference
+      duration: 1.1,
       smoothWheel: true,
+      // Let nested scrollable boxes scroll natively instead of being hijacked by Lenis
+      prevent: scrollsInside,
       autoRaf: true,
-    });
-
-    // While the page is moving, ignore the mouse: otherwise cards sliding under a
-    // parked cursor fire hover effects (e.g. mounting WebGL in Approach cards),
-    // which causes the random "break" in the middle of a smooth scroll.
-    const root = document.documentElement;
-    let scrolling = false;
-    let stopTimer: ReturnType<typeof setTimeout>;
-    lenis.on("scroll", () => {
-      if (!scrolling) {
-        scrolling = true;
-        root.classList.add("is-scrolling");
-      }
-      clearTimeout(stopTimer);
-      stopTimer = setTimeout(() => {
-        scrolling = false;
-        root.classList.remove("is-scrolling");
-      }, 120);
     });
 
     // Once images / fonts finish loading, re-measure so Lenis and AOS use the real page height.
@@ -78,8 +75,6 @@ export default function SmoothScroll({
 
     return () => {
       window.removeEventListener("load", onLoad);
-      clearTimeout(stopTimer);
-      root.classList.remove("is-scrolling");
       mo.disconnect();
       io.disconnect();
       lenis.destroy();

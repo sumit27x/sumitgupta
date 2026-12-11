@@ -34,10 +34,12 @@ export const BackgroundGradientAnimation = ({
   containerClassName?: string;
 }) => {
   const interactiveRef = useRef<HTMLDivElement>(null);
-  const [curX, setCurX] = useState(0);
-  const [curY, setCurY] = useState(0);
-  const [tgX, setTgX] = useState(0);
-  const [tgY, setTgY] = useState(0);
+  // Pointer-follow animation runs outside React state: updating state on every
+  // frame re-rendered this whole component and janked scrolling when the cursor
+  // sat over it.
+  const cur = useRef({ x: 0, y: 0 });
+  const tg = useRef({ x: 0, y: 0 });
+  const rafId = useRef(0);
 
   useEffect(() => {
     document.body.style.setProperty("--gradient-background-start", gradientBackgroundStart);
@@ -63,23 +65,35 @@ export const BackgroundGradientAnimation = ({
     blendingValue,
   ]);
 
-  useEffect(() => {
-    function move() {
-      if (!interactiveRef.current) {
-        return;
-      }
-      setCurX((prev) => prev + (tgX - curX) / 20);
-      setCurY((prev) => prev + (tgY - curY) / 20);
-      interactiveRef.current.style.transform = `translate(${Math.round(curX)}px, ${Math.round(curY)}px)`;
+  const step = () => {
+    const el = interactiveRef.current;
+    if (!el) {
+      rafId.current = 0;
+      return;
     }
-    move();
-  }, [tgX, tgY, curX, curY]);
+    cur.current.x += (tg.current.x - cur.current.x) / 20;
+    cur.current.y += (tg.current.y - cur.current.y) / 20;
+    el.style.transform = `translate(${Math.round(cur.current.x)}px, ${Math.round(cur.current.y)}px)`;
+    if (
+      Math.abs(tg.current.x - cur.current.x) > 0.5 ||
+      Math.abs(tg.current.y - cur.current.y) > 0.5
+    ) {
+      rafId.current = requestAnimationFrame(step);
+    } else {
+      rafId.current = 0;
+    }
+  };
+
+  useEffect(() => {
+    return () => cancelAnimationFrame(rafId.current);
+  }, []);
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
     if (interactiveRef.current) {
       const rect = interactiveRef.current.getBoundingClientRect();
-      setTgX(e.clientX - rect.left);
-      setTgY(e.clientY - rect.top);
+      tg.current.x = e.clientX - rect.left;
+      tg.current.y = e.clientY - rect.top;
+      if (!rafId.current) rafId.current = requestAnimationFrame(step);
     }
   };
 
@@ -113,7 +127,7 @@ export const BackgroundGradientAnimation = ({
       <div
         className={cn(
           "gradients-container h-full w-full blur-lg",
-          isSafari ? "blur-2xl" : "[filter:url(#blurMe)_blur(40px)]"
+          isSafari ? "blur-2xl" : "[filter:blur(40px)]"
         )}
       >
         <div

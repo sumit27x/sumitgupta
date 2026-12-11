@@ -88,20 +88,14 @@ export const projects = [
     link: "https://www.soulofhospitality.com/",
   },
   {
-    id: 2,
-    title: "Urbania Realty",
-    des: "Luxury real estate website for premium residential developments.",
-    img: "/image/urbania.png",
-    iconLists: [
-      "/icon/next.svg",
-      "/icon/tail.svg",
-      "/icon/strapi.svg",
-      "/icon/gsap.svg",
-    ],
-    link: "https://urbaniarealty.in/",
+    id: 24,
+    title: "L&T Vyoma",
+    des: "Cloud, hyperscale data center and AI factory services website.",
+    img: "/image/lt-vyoma-full.png",
+    iconLists: ["/icon/next.svg", "/icon/re.svg", "/icon/js.svg", "/icon/node.svg", "/icon/postgresql.svg"],
+    link: "https://larsentoubrovyoma.com/",
   },
-
-        {
+  {
     id: 15,
     title: "MSE-Metropolitan Stock Exchange",
     des: "A dynamic and secure platform delivering seamless access to modern financial markets and trading.",
@@ -115,7 +109,19 @@ export const projects = [
     ],
     link: "https://mseindia.com/",
   },
-
+  {
+    id: 2,
+    title: "Urbania Realty",
+    des: "Luxury real estate website for premium residential developments.",
+    img: "/image/urbania.png",
+    iconLists: [
+      "/icon/next.svg",
+      "/icon/tail.svg",
+      "/icon/strapi.svg",
+      "/icon/gsap.svg",
+    ],
+    link: "https://urbaniarealty.in/",
+  },
   {
     id: 3,
     title: "NMIMS",
@@ -130,7 +136,14 @@ export const projects = [
     ],
     link: "https://online.nmims.edu/",
   },
-
+  {
+    id: 18,
+    title: "JM Financial",
+    des: "Financial services platform offering research, investment ideas and demat account onboarding.",
+    img: "/image/jm-financial-full.png",
+    iconLists: ["/icon/next.svg", "/icon/bootstrap.svg", "/icon/js.svg", "/icon/node.svg", "/icon/postgresql.svg"],
+    link: "https://www.jmfinancialservices.in/",
+  },
   {
     id: 6,
     title: "Soulinkk",
@@ -144,23 +157,14 @@ export const projects = [
     ],
     link: "https://www.soulinkkworldwidemedia.com/",
   },
-
-
-  //   {
-  //   id: 3,
-  //   title: "HoliMela Lovebraj",
-  //   des: "A grand Holi festival digital campaign project celebrating colors, culture, and the soul of Braj.",
-  //   img: "/project/holimela-lovebraj.png",
-  //   iconLists: [
-  //     "/icon/next.svg",
-  //     "/icon/bootstrap.svg",
-  //     "/icon/js.svg",
-  //     "/icon/laravel.svg",
-  //     "/icon/gsap.svg",
-  //   ],
-  //   link: "https://holimela.lovebraj.com/",
-  // },
-
+  {
+    id: 20,
+    title: "HV Jewels",
+    des: "Elegant fine jewellery brand website presenting collections and events.",
+    img: "/image/hv-jewels-full.png",
+    iconLists: ["/icon/elementor.svg", "/icon/js.svg", "/icon/wordpress.svg", "/icon/woocommerce.svg"],
+    link: "https://hvjewels.com/",
+  },
   {
     id: 4,
     title: "Simpolo",
@@ -188,8 +192,6 @@ export const projects = [
     ],
     link: "https://www.begurs.com/",
   },
-
-
   {
     id: 7,
     title: "Bellwether Capital",
@@ -216,15 +218,7 @@ export const projects = [
     ],
     link: "https://magus-fashion.vercel.app/",
   },
-  // {
-  //   id: 9,
-  //   title: "TeleCRM",
-  //   des: "A SaaS CRM platform designed to streamline sales calling, lead management, and team productivity.",
-  //   img: "/project/telecrm.png",
-  //   iconLists: ["/icon/next.svg", "/icon/bootstrap.svg", "/icon/node.svg"],
-  //   link: "https://telecrm.in/",
-  // },
-      {
+  {
     id: 14,
     title: "Mindspace Fusion",
     des: "A sleek digital showcase for modern urban living, blending style, space, and smart design.",
@@ -271,11 +265,9 @@ export const projects = [
     des: "Travel and tourism website offering curated holiday experiences.",
     img: "/image/trail-blazer-tours.png",
     iconLists: [
-      // "/icon/next.svg",
-      "/icon/tail.svg",
-      // "/icon/ts.svg",
-      // "/icon/three.svg",
-      "/icon/gsap.svg",
+      "/icon/html.svg",
+      "/icon/bootstrap.svg",
+      "/icon/js.svg",
       "/icon/wordpress.svg",
     ],
     link: "https://trailblazertours.com/",
@@ -297,7 +289,7 @@ export const projects = [
     id: 16,
     title: "Dolat Capital Quant",
     des: "Quantitative investing website showcasing data-driven equity strategies and research.",
-    img: "/image/dolat-capital-quant.png",
+    img: "/image/dolat-capital-quant-original.png",
     iconLists: [
       "/icon/html.svg",
       "/icon/js.svg",
@@ -306,9 +298,76 @@ export const projects = [
     ],
     link: "https://quant.dolatcapital.com/",
   },
-
-
-
+  {
+    id: 17,
+    title: "Astral Pipes",
+    des: "Corporate website for a leading plumbing and piping solutions brand.",
+    img: "/image/astral-pipes-full.png",
+    iconLists: ["/icon/html.svg", "/icon/bootstrap.svg", "/icon/js.svg", "/icon/wordpress.svg"],
+    link: "https://www.astralpipes.com/",
+  },
+  {
+    id: 21,
+    title: "FlipSpaces",
+    des: "Workspace design and build company website showcasing interior projects.",
+    img: "/image/flipspaces-full.png",
+    iconLists: ["/icon/bootstrap.svg", "/icon/js.svg", "/icon/gsap.svg", "/icon/wordpress.svg"],
+    link: "https://flipspaces.com/",
+  },
+  {
+    id: 22,
+    title: "Mastek",
+    des: "Enterprise IT and AI services company website for global businesses.",
+    img: "/image/mastek-full.png",
+    iconLists: ["/icon/elementor.svg", "/icon/bootstrap.svg", "/icon/js.svg", "/icon/wordpress.svg"],
+    link: "https://www.mastek.com/",
+  },
+  {
+    id: 23,
+    title: "TeleCRM",
+    des: "SaaS website for a sales CRM with calling, WhatsApp and automation.",
+    img: "/image/telecrm-full.png",
+    iconLists: ["/icon/next.svg", "/icon/tail.svg", "/icon/node.svg", "/icon/postgresql.svg"],
+    link: "https://telecrm.in/",
+  },
+  {
+    id: 25,
+    title: "Blue Cross Laboratories",
+    des: "Pharmaceutical company website covering products, R&D and quality management.",
+    img: "/image/blue-cross-full.png",
+    iconLists: ["/icon/html.svg", "/icon/bootstrap.svg", "/icon/tail.svg", "/icon/wordpress.svg"],
+    link: "https://www.bluecrosslabs.com/",
+  },
+  //   {
+  //   id: 3,
+  //   title: "HoliMela Lovebraj",
+  //   des: "A grand Holi festival digital campaign project celebrating colors, culture, and the soul of Braj.",
+  //   img: "/project/holimela-lovebraj.png",
+  //   iconLists: [
+  //     "/icon/next.svg",
+  //     "/icon/bootstrap.svg",
+  //     "/icon/js.svg",
+  //     "/icon/laravel.svg",
+  //     "/icon/gsap.svg",
+  //   ],
+  //   link: "https://holimela.lovebraj.com/",
+  // },
+  // {
+  //   id: 9,
+  //   title: "TeleCRM",
+  //   des: "A SaaS CRM platform designed to streamline sales calling, lead management, and team productivity.",
+  //   img: "/project/telecrm.png",
+  //   iconLists: ["/icon/next.svg", "/icon/bootstrap.svg", "/icon/node.svg"],
+  //   link: "https://telecrm.in/",
+  // },
+  // {
+  // id: 19,
+  // title: "Acetech Expo",
+  // des: "Official website of a leading architecture, interiors and construction exhibition.",
+  // img: "/image/acetech-expo-full.png",
+  // iconLists: ["/icon/html.svg", "/icon/js.svg", "/icon/wordpress.svg"],
+  // link: "https://acetechexpo.com/",
+  // },
 ];
 
 export const testimonials = [
