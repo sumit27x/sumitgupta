@@ -76,7 +76,8 @@ export const projects = [
     id: 1,
     title: "Soul Of Hospitality",
     des: "Hospitality & travel media platform showcasing industry insights and stories.",
-    img: "/image/soh.png",
+    // img: "/image/soh.png",
+    img: "/image/soh-screenshot.png",
     // img: "/image/soul-of-hospitality.png",
     iconLists: [
       "/icon/next.svg",
@@ -100,6 +101,7 @@ export const projects = [
     title: "MSE-Metropolitan Stock Exchange",
     des: "A dynamic and secure platform delivering seamless access to modern financial markets and trading.",
     img: "/image/mse.png",
+    // img: "/image/mse-screenshot.png",
     iconLists: [
       "/icon/next.svg",
       "/icon/tail.svg",
@@ -113,7 +115,8 @@ export const projects = [
     id: 2,
     title: "Urbania Realty",
     des: "Luxury real estate website for premium residential developments.",
-    img: "/image/urbania.png",
+    // img: "/image/urbania.png",
+    img: "/image/urbania-screenshot.png",
     iconLists: [
       "/icon/next.svg",
       "/icon/tail.svg",
@@ -126,7 +129,8 @@ export const projects = [
     id: 3,
     title: "NMIMS",
     des: "online education offering industry-focused degree and professional programs.",
-    img: "/image/nmims.png",
+    // img: "/image/nmims.png",
+    img: "/image/nmims-screenshot.png",
     iconLists: [
       "/icon/next.svg",
       "/icon/tail.svg",
@@ -169,7 +173,8 @@ export const projects = [
     id: 4,
     title: "Simpolo",
     des: "Premium tiles and bathware brand website with product showcases.",
-    img: "/image/simpolo.png",
+    // img: "/image/simpolo.png",
+    img: "/image/simpolo-screenshot.png",
     iconLists: [
       "/icon/next.svg",
       "/icon/tail.svg",
@@ -183,7 +188,8 @@ export const projects = [
     id: 5,
     title: "Begur",
     des: "Corporate law firm website with a focus on legal expertise and trust.",
-    img: "/image/begur.png",
+    // img: "/image/begur.png",
+    img: "/image/begur-screenshot.png",
     iconLists: [
       "/icon/next.svg",
       "/icon/tail.svg",
@@ -222,7 +228,8 @@ export const projects = [
     id: 14,
     title: "Mindspace Fusion",
     des: "A sleek digital showcase for modern urban living, blending style, space, and smart design.",
-    img: "/image/mindspace-fusion.png",
+    // img: "/image/mindspace-fusion.png",
+    img: "/image/mindspace-fusion-screenshot.png",
     iconLists: [
       "/icon/html.svg",
       "/icon/bootstrap.svg",
@@ -235,7 +242,8 @@ export const projects = [
     id: 10,
     title: "Runwal Realty",
     des: "Premium real estate brand highlighting residential and commercial projects.",
-    img: "/image/runwal.png",
+    // img: "/image/runwal.png",
+    img: "/image/runwal-screenshot.png",
     iconLists: [
       "/icon/html.svg",
       "/icon/tail.svg",
@@ -276,7 +284,8 @@ export const projects = [
     id: 13,
     title: "Cignus Powai",
     des: "Real estate project website for a modern urban property.",
-    img: "/image/cignus.png",
+    // img: "/image/cignus.png",
+    img: "/image/cignus-screenshot.png",
     iconLists: [
       "/icon/html.svg",
       "/icon/bootstrap.svg",
